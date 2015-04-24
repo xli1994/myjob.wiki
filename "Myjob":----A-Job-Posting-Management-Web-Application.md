@@ -1,6 +1,8 @@
 # Job Posting Management Web Application
 
-This is a job posting web application that is fully designed and developed by myself. It may be used by mid or small size companies for their HR to manage job posting, job submission, including add/edit/delete/disable job post, view applicants profile and forward application to other colleagues. It also allows applicants to view, search and submit application.
+This is a job posting management web application that is fully designed and developed by myself and can be demonstrated upon request. 
+
+This application may be used by mid or small size companies for their HR to manage job posting, job submission, including add/edit/delete/disable job post, view applicants profile and forward application to other colleagues. It also allows applicants to view, search and submit application.
 
 Technologies used in this project are: JEE 7, JDK 1.8, JSF 2.2, Primefaces 5.1, JPA 2.1 with Hibernate implementation 4.3.8, Solr 5.0 for job search. Database is MySQL 5.6. Application server is Tomcat 8.0.18.
 
