@@ -1,12 +1,14 @@
 # Job Posting Management Web Application
 
-This is a job posting web application that is fully designed and developed by myself. It may be used by mid or small size companies for their HR to manage job posting, job submission, including add/edit/delete/disable job post, view applicants profile and uploaded resume.
+This is a job posting web application that is fully designed and developed by myself. It may be used by mid or small size companies for their HR to manage job posting, job submission, including add/edit/delete/disable job post, view applicants profile and forward application to other colleagues. It also allows applicants to view, search and submit application.
 
 Technologies used in this project are: JEE 7, JDK 1.8, JSF 2.2, Primefaces 5.1, JPA 2.1 with Hibernate implementation 4.3.8, Solr 5.0 for job search. Database is MySQL 5.6. Application server is Tomcat 8.0.18.
 
-This application include two parts:
+This application include three parts:
 
 ****Part 1. Job Management****
+
+This part is for company internal job post management.
 
 **Add/Edit Job:**
 In this page, you may enter all data for a job posting.
@@ -14,6 +16,10 @@ Before you save, you may preview. You may choose "Save Only" (not publish to pub
 ![Add/Edit a job posting](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/AddJob_1.png?raw=true)
 ![Add/Edit job 2](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/AddJob_2.png)
 ![Add/Edit 3](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/AddJob_3.png)
+
+**Previw Job:**
+You may view/preview job:
+![View/Preview a job](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/adminViewJob.png)
 
 **Manage Job Posting:** 
 In this page, you may view/edit/delete/replicate a job post, or sort by posted date, or make the job post inactive/active. You may be able to delete batch selected job posts. 
@@ -54,9 +60,28 @@ This part included two pages:
 In this page, applicants can view job and sort job by job type, location or posted date.
 ![Current job list](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/currentjobList.png)
 
+**View Job:**
+In this page, applicants can view job detail and click "Apply"
+![View Job](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/viewjob.png)
 **Apply Form:**
 This is a standard apply form, some data is required, some are optional.
 ![Apply 1](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/apply_1.png)
 ![Apply](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/apply_2.png)
 
-This application is still in progress. The search function is not implemented yet, I am planning to use Apache Solr to perform the search function. The "Setup" tab is not implemented either since I have not figured out what to setup, except file desk location for uploaded resume.
+****Part 3. Search Job****
+
+Applicants can search job with any key word:
+
+**Search job keyword:**
+![result](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/serachResult.png)
+
+**Search location keyword:**
+![search location](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/serachResult_location.png)
+
+**Search job type:**
+![search job type](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/serachResult_jobType.png)
+
+**No results found:**
+![no result](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/searchNoResult.png)
+
+This application is still in progress.  The "Setup" tab is not implemented yet since I have not figured out what to setup, except file desk location for uploaded resume.
