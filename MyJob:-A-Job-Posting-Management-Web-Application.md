@@ -24,7 +24,7 @@ You may view/preview job:
 ![View/Preview a job](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/adminViewJob.png)
 
 **Manage Job Posting:** 
-In this page, you may view/edit/delete/replicate a job post, or sort by posted date, or make the job post inactive/active. You may be able to delete batch selected job posts. 
+In this page, you may view/edit/delete/replicate a job post, or sort list by job code, job title, posted date and active status.  You may change the job status to inactive/active. You may be able to delete batch selected job posts. 
 
 "Replicate job" is a convenient function. With it, you may create a new job post by replicating an existing job data and simply modify it.
 The pagination function is not implemented here, unless you want to hire hundreds of people.
