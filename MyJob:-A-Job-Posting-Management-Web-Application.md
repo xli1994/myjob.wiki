@@ -21,7 +21,8 @@ Before you save, you may preview. You may choose "Save Only" (not publish to pub
 
 **Previw Job:**
 You may view/preview job:
-![View/Preview a job](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/adminViewJob.png)
+![View/Preview a job](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/preview_1.png)
+![View/Preview a job 2](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/preview_2.png)
 
 **Manage Job Posting:** 
 In this page, you may view/edit/delete/replicate a job post, or sort list by job code, job title, posted date and active status.  You may change the job status to inactive/active. You may be able to delete batch selected job posts. 
@@ -78,7 +79,7 @@ Applicants can search job with any key word:
 **Search job keyword:**
 ![result](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/serachResult.png)
 
-**Search location keyword:**
+**Narrow down result with other keyword, such as location:**
 ![search location](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/serachResult_location.png)
 
 **Search job type:**
@@ -87,4 +88,5 @@ Applicants can search job with any key word:
 **No results found:**
 ![no result](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/searchNoResult.png)
 
-This application is still in progress.  The "Setup" tab is not implemented yet since I have not figured out what to setup, except file desk location for uploaded resume.
+
+This application is still in progress.  The "Setup" tab is not implemented yet since I have not figured out what to setup, except file desk location for uploaded resume. Next, it may be necessary to add search applicant function for internal HR.
