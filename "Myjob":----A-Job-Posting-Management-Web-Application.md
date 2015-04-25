@@ -54,9 +54,9 @@ In this page, you may forward this applicant's information to other people, such
 ![Forward 1](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/forward_1.png)
 ![Forward 2](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/forward_2.png)
 
-****Part 2. Job list and Apply Form****
+****Part 2. Job List and Apply Form****
 
-This part included two pages:
+This part is for job seekers
 
 **Job List:**
 In this page, applicants can view job and sort job by job type, location or posted date.
@@ -65,6 +65,7 @@ In this page, applicants can view job and sort job by job type, location or post
 **View Job:**
 In this page, applicants can view job detail and click "Apply"
 ![View Job](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/viewjob.png)
+
 **Apply Form:**
 This is a standard apply form, some data is required, some are optional.
 ![Apply 1](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/apply_1.png)
