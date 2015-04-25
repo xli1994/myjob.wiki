@@ -1,1 +1,1 @@
-Welcome to the myjob wiki!
+Welcome to the MyJOb wiki!
