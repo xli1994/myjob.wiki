@@ -2,7 +2,7 @@
 
 This is a job posting management web application that is fully designed and developed by myself and can be demonstrated upon request. 
 
-This application may be used by mid or small size companies for their HR to manage job posting, job submission, including add/edit/delete/disable job post, view applicants profile and forward application to other colleagues. It also allows applicants to view, search and submit application.
+This application may be used by mid or small size companies for their HR to manage job posting, job submission, including add/edit/delete/disable job post, view applicants profile, change application status with comments, forward application to other colleagues, search applicant. Job seekers can view, search and submit application.
 
 Technologies used in this project are: JEE 7, JDK 1.8, JSF 2.2, Primefaces 5.1, JPA 2.1 with Hibernate implementation 4.3.8, Solr 5.0 for job search. Database is MySQL 5.6. Application server is Tomcat 8.0.18.
 
@@ -10,7 +10,7 @@ This application include three parts:
 
 ****Part 1. Job Management****
 
-This part is for company internal job post management.
+This part is for company HR internal job post management.
 
 **Add/Edit Job:**
 In this page, you may enter all data for a job posting.
@@ -20,14 +20,15 @@ Before you save, you may preview. You may choose "Save Only" (not publish to pub
 ![Add/Edit 3](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/AddJob_3.png)
 
 **Previw Job:**
-You may view/preview job:
+You may view/preview job before save:
 ![View/Preview a job](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/preview_1.png)
 ![View/Preview a job 2](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/preview_2.png)
 
 **Manage Job Posting:** 
-In this page, you may view/edit/delete/replicate a job post, or sort list by job code, job title, posted date and active status.  You may change the job status to inactive/active. You may be able to delete batch selected job posts. 
+In this page, you may view/edit/delete/replicate a job post, or sort list by job code, job title, posted date and active status.  You may change the job status to inactive/active (if inactive, job seekers can't see it). You may delete batch selected job posts. 
 
-"Replicate job" is a convenient function. With it, you may create a new job post by replicating an existing job data and simply modify it.
+"Replicate job" is a convenient function that allow you to create a new job post by replicating an existing job data, then simply modify it.
+
 The pagination function is not implemented here, unless you want to hire hundreds of people.
 
 ![Manage Job post 1](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/ManageJob.png)
@@ -54,6 +55,26 @@ Here you may change application status and add comments:
 In this page, you may forward this applicant's information to other people, such as hiring manager, with or without attached resume,
 ![Forward 1](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/forward_1.png)
 ![Forward 2](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/forward_2.png)
+
+**Search Applicants:**
+In this page, you may enter applicant's first/last name, email, phone number, or job title keyword to perform search. You may enter more words to narrow down search results
+
+Search by name:
+![search app2](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/searchApplicant_1.png)
+
+Search by full name (narrow down search):
+![search app2](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/searchApplicant_2.png)
+
+Search by email:
+![search app2](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/searchApplicant_3.png)
+
+Search by phone number:
+![search app2](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/searchApplicant_4.png)
+
+Search by job title keyword:
+![search app2](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/searchApplicant_5.png)
+
+
 
 ****Part 2. Job List and Apply Form****
 
@@ -89,4 +110,4 @@ Applicants can search job with any key word:
 ![no result](https://github.com/xli1994/myjob/blob/lxs1/myjob_images/searchNoResult.png)
 
 
-This application is still in progress.  The "Setup" tab is not implemented yet since I have not figured out what to setup, except file desk location for uploaded resume. Next, it may be necessary to add search applicant function for internal HR.
+This application is still in progress.  The "Setup" tab is not implemented yet since I have not figured out what to setup, except file desk location for uploaded resume. 
